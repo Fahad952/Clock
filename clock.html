@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clock/StopWatch</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+    <div class="w-100 bg-dark text-light h-100 fixed-top">
+        <header class="navbar bg-light text-dark">
+            <p style="margin: auto auto auto 30px;">Work Timely Because Time Is Not Satable....</p>
+        </header>
+        <nav class="navbar bg-secondary">
+            <button id="clock" class="btn btn-sm bg-white w-25" style="margin-left:300px;">Clock</button>
+            <button id="stopwatch" class="btn btn-sm bg-white w-25" style="margin-right: 300px;">StopWatch</button>
+        </nav>
+
+        <div id="ghori" class="h-25 w-25 bg-secondary fixed-top " style="margin: 250px auto auto 600px;">
+            <h4 style="margin: 50px auto auto 120px;"></h4>
+            <small class="fixed-top" style="margin: 307px auto auto 850px;"></small>
+            <p style="margin: 20px auto auto 145px; font-size: 18px;"></p>
+        </div>
+
+
+        <div id="thamaghori" class="h-25 w-25 bg-secondary fixed-top"  style="margin: 250px auto auto 600px; display: none;" >
+                <p style="margin: 30px auto auto 150px; font-size: 25px;">00.00.00</p>
+                <button id="start" class="btn bg-light w-25" style="margin: auto auto auto 20px;">Start</button>
+                <button id="stop" class="btn bg-light m-3 w-25">Stop</button>
+                <button id="refresh" class="btn bg-light m-2 w-25">Refresh</button>
+        </div>
+        <footer class="bg-secondary w-100 p-2 text-white fixed-top" style="margin: 680px auto auto auto;">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe, ut.</p>
+        </footer>
+    </div>
+
+<script src="clock.js"></script>
+</body>
+</html>
